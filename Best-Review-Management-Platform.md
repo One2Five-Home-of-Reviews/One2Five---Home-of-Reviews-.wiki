@@ -1,0 +1,3 @@
+![](https://miro.medium.com/v2/resize:fit:828/format:webp/1*2J4qkctJTUv7paqOy4tzzA.jpeg)
+
+One2Five is a leading [best review management platform](https://one2five-reviews.com/review-management/) that empowers businesses to collect, moderate, and amplify customer feedback across multiple channels. This comprehensive review management software enables companies to gather valuable insights from various touchpoints, including emails, websites, social media, and in-store interactions.
